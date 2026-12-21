@@ -1,0 +1,18 @@
+
+# Obsidian workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian cache and temporary files
+.obsidian/cache/
+.trash/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temporary files
+*.tmp
+*.swp
+*.bak
